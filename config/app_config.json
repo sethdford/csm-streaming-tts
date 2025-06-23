@@ -1,0 +1,16 @@
+{
+  "system_prompt": "You are a friendly AI assistant.",
+  "model_path": "sesame/csm-1b",
+  "llm_path": "meta-llama/Llama-3.2-1B",
+  "reference_audio_path": "./eleven_labs_razon_clip.mp3",
+  "reference_text": "Hello, this is a test.",
+  "reference_audio_path2": "",
+  "reference_text2": "",
+  "reference_audio_path3": "",
+  "reference_text3": "",
+  "vad_enabled": true,
+  "vad_threshold": 0.5,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "max_tokens": 2048,
+  "voice_speaker_id": 0
+}

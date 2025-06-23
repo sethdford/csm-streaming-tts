@@ -1,0 +1,31 @@
+    1  apt-get update
+    2  sudo apt-get install -y libportaudio2 libportaudio-dev
+    3  apt-get install -y libportaudio2 libportaudio-dev
+    4  apt-get upgrade
+    5  sudo apt-get install -y libportaudio2 libportaudio-dev
+    6  apt-get install git
+    7  https://github.com/davidbrowne17/csm-streaming.git
+    8  git clone https://github.com/davidbrowne17/csm-streaming.git
+    9  cd csm-streaming/
+   10  python3.10 -m venv .venv
+   11  source .venv/bin/activate
+   12  pip install -r requirements.txt
+   13  python setup.py 
+   14  huggingface-cli login
+   15  python main.py 
+   16  pip install soundfile
+   17  apt-get install portaudio19-dev
+   18  pip install --upgrade sounddevice
+   19  python main.py 
+   20  apt-get install -y build-essential
+   21  python main.py 
+   22  ls
+   23  python main.py 
+   24  vi main2.py
+   25  apt install bim
+   26  apt install vim
+   27  vi main2.py
+   28  chmod a+rwx
+   29  chmod a+rwx main2.py 
+   30  python main2.py 
+   31  history
